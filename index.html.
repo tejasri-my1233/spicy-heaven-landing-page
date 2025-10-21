@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spicy Heaven | Your Taste Buds Deserve a Vacation!</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Styles & Inter Font */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fefefe;
+        }
+        .hero-bg {
+            background-image: url('https://placehold.co/1200x800/222222/FFD700?text=Spicy+Heaven+Flavor+Adventure');
+            background-size: cover;
+            background-position: center;
+        }
+        .fire-gradient {
+            background: linear-gradient(90deg, #ff4500 0%, #ff8c00 50%, #ffc400 100%);
+        }
+    </style>
+</head>
+<body class="text-gray-900">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="container mx-auto flex justify-between items-center p-4">
+            <h1 class="text-3xl font-extrabold fire-gradient bg-clip-text text-transparent">Spicy Heaven</h1>
+            <nav>
+                <a href="#menu" class="text-gray-700 hover:text-red-600 px-3 py-2 rounded-lg transition duration-300 hidden sm:inline">Menu</a>
+                <a href="#story" class="text-gray-700 hover:text-red-600 px-3 py-2 rounded-lg transition duration-300 hidden sm:inline">Our Story</a>
+                <a href="#contact" class="fire-gradient text-white font-semibold py-2 px-4 rounded-full shadow-lg hover:shadow-xl transition duration-300 ml-4">ORDER NOW</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section - Unique Value Proposition -->
+    <section class="hero-bg py-24 md:py-40 text-white relative">
+        <div class="absolute inset-0 bg-black opacity-60"></div>
+        <div class="container mx-auto text-center relative z-10 px-4">
+            <p class="text-lg font-semibold text-yellow-400 mb-2 uppercase tracking-widest">Spice Level: Customizable</p>
+            <h2 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+                Your Taste Buds Deserve a Vacation!
+            </h2>
+            <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto">
+                Discover the bold, authentic flavors that transport you—from fragrant curries to sizzling street noodles. **Flavor without the fear.**
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="#menu" class="fire-gradient text-white font-bold py-4 px-8 rounded-full text-lg shadow-2xl hover:bg-red-700 transition duration-300 transform hover:scale-105">
+                    VIEW FULL MENU
+                </a>
+                <a href="#order" class="bg-white text-gray-900 font-bold py-4 px-8 rounded-full text-lg shadow-2xl hover:bg-gray-100 transition duration-300 transform hover:scale-105">
+                    START YOUR ORDER
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Key Features / Benefits -->
+    <section id="benefits" class="py-16 bg-gray-50 px-4">
+        <div class="container mx-auto text-center">
+            <h3 class="text-3xl font-bold mb-12">Why Choose Spicy Heaven?</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Feature 1: Customizable Heat -->
+                <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="text-5xl mb-4 fire-gradient bg-clip-text text-transparent">🌶️</div>
+                    <h4 class="text-xl font-semibold mb-3">Your Heat, Your Way</h4>
+                    <p class="text-gray-600">From 'Mild & Mellow' to 'Inferno Mode'—you control the spice. Perfect for couples, families, and solo adventurers.</p>
+                </div>
+
+                <!-- Feature 2: Authentic Global Flavors -->
+                <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="text-5xl mb-4 fire-gradient bg-clip-text text-transparent">🌍</div>
+                    <h4 class="text-xl font-semibold mb-3">Authentic Global Flavors</h4>
+                    <p class="text-gray-600">Our chefs source the finest spices to bring you genuine tastes from Southeast Asia, India, and beyond.</p>
+                </div>
+
+                <!-- Feature 3: Fast & Fresh -->
+                <div class="p-6 bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="text-5xl mb-4 fire-gradient bg-clip-text text-transparent">🛵</div>
+                    <h4 class="text-xl font-semibold mb-3">Ready When You Are</h4>
+                    <p class="text-gray-600">Enjoy fast takeout and reliable delivery. Delicious, high-quality food, delivered hot and fresh to your door.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Menu Preview & Featured Dish -->
+    <section id="menu" class="py-20 px-4">
+        <div class="container mx-auto">
+            <h3 class="text-4xl font-extrabold text-center mb-4">Our Must-Try Dishes</h3>
+            <p class="text-center text-xl text-gray-600 mb-12">Flavor so good, you'll try to eat with your eyes.</p>
+
+            <div class="flex flex-col md:flex-row items-center bg-white rounded-2xl shadow-2xl overflow-hidden">
+                <!-- Image Container -->
+                <div class="md:w-1/2">
+                    <!-- Placeholder image URL from previous step -->
+                    <img src="http://googleusercontent.com/image_generation_content/0" 
+                         alt="A steaming, richly colored bowl of curry and noodles, showcasing the Spicy Heaven menu." 
+                         class="w-full h-96 object-cover" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/800x600/FF4500/FFFFFF?text=Featured+Spicy+Dish'">
+                </div>
+                <!-- Content -->
+                <div class="md:w-1/2 p-8 md:p-12">
+                    <p class="text-xs font-bold uppercase fire-gradient bg-clip-text text-transparent mb-2">Customer Favorite</p>
+                    <h4 class="text-3xl font-bold mb-4">The Dragon's Breath Chicken</h4>
+                    <p class="text-gray-700 mb-6">Tender chicken wok-tossed in our secret chili-garlic sauce, served over jasmine rice. It's smoky, sweet, and packs the perfect punch. Choose your heat level: 1-5.</p>
+                    <ul class="list-disc list-inside text-gray-600 mb-6 space-y-2">
+                        <li>Fresh, local vegetables</li>
+                        <li>House-made chili oil</li>
+                        <li>Can be prepared Vegetarian/Vegan</li>
+                    </ul>
+                    <a href="#order" class="fire-gradient text-white font-bold py-3 px-6 rounded-full shadow-lg hover:shadow-xl transition duration-300">
+                        ORDER DRAGON'S BREATH NOW
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Testimonials / Social Proof -->
+    <section class="py-16 bg-red-50 px-4">
+        <div class="container mx-auto text-center">
+            <h3 class="text-3xl font-bold mb-12">What Our Fans Are Saying</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-red-500">
+                    <p class="italic text-gray-700 mb-4">"Finally, a spicy place that gets it! I love that I can get the perfect amount of heat every time. The Coconut Curry is unbelievably rich and flavorful. Five stars!"</p>
+                    <p class="font-semibold text-sm text-gray-900">— Alex R., Food Blogger</p>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-red-500">
+                    <p class="italic text-gray-700 mb-4">"The delivery was fast, the food was hot, and the Dragon's Breath Chicken lived up to the hype. My wife got the 'Mild' version and loved it—a win-win for our date night!"</p>
+                    <p class="font-semibold text-sm text-gray-900">— Sarah K., Local Customer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Final CTA Banner -->
+    <section id="order" class="bg-red-700 py-16 text-white text-center px-4">
+        <h3 class="text-3xl md:text-4xl font-bold mb-4">Ready to Spice Up Your Life?</h3>
+        <p class="text-lg mb-8">Click below to order takeout or delivery, or reserve a table for a full dining experience.</p>
+        <a href="tel:5551234567" class="bg-yellow-400 text-red-800 font-extrabold py-4 px-10 rounded-full text-xl shadow-2xl hover:bg-yellow-300 transition duration-300 transform hover:scale-105">
+            CALL TO ORDER (555) 123-4567
+        </a>
+    </section>
+
+    <!-- 6. Footer & Contact Information -->
+    <footer id="contact" class="bg-gray-800 text-gray-300 py-12 px-4">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Location -->
+            <div>
+                <h5 class="text-xl font-bold text-white mb-4">Find Us</h5>
+                <p>123 Flavor Lane, Downtown</p>
+                <p>[Your City/Town, 12345]</p>
+            </div>
+            <!-- Hours -->
+            <div>
+                <h5 class="text-xl font-bold text-white mb-4">Hours of Operation</h5>
+                <p>Mon - Thu: 11:30 AM – 9:00 PM</p>
+                <p>Fri - Sat: 11:30 AM – 10:30 PM</p>
+                <p>Sunday: Closed</p>
+            </div>
+            <!-- Contact -->
+            <div>
+                <h5 class="text-xl font-bold text-white mb-4">Get In Touch</h5>
+                <p>Phone: (555) 123-4567</p>
+                <p>Email: <a href="mailto:hello@spicyheaven.com" class="hover:text-red-400">hello@spicyheaven.com</a></p>
+                <div class="mt-4 flex space-x-4">
+                    <!-- Placeholder Social Links -->
+                    <a href="#" class="hover:text-red-400 transition duration-300">Facebook</a>
+                    <a href="#" class="hover:text-red-400 transition duration-300">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-sm mt-10 border-t border-gray-700 pt-6">
+            &copy; 2024 Spicy Heaven. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
